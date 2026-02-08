@@ -94,3 +94,5 @@ app.*.map.json
 
 # Coverage
 coverage/
+
+.claude/
