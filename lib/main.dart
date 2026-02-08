@@ -20,11 +20,11 @@ void main() {
     ),
   );
 
-  runApp(const EcoTrackApp());
+  runApp(const EcoTraceApp());
 }
 
-class EcoTrackApp extends StatelessWidget {
-  const EcoTrackApp({super.key});
+class EcoTraceApp extends StatelessWidget {
+  const EcoTraceApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -39,7 +39,7 @@ class EcoTrackApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => StepProvider()),
       ],
       child: MaterialApp(
-        title: 'EcoTrack',
+        title: 'EcoTrace',
         debugShowCheckedModeBanner: false,
         theme: AppTheme.lightTheme,
         initialRoute: AppRoutes.splash,

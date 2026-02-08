@@ -113,7 +113,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       const SizedBox(width: 8),
                       const Expanded(
                         child: Text(
-                          'Demo: demo@ecotrack.com / Demo1234',
+                          'Demo: demo@ecotrace.com / Demo1234',
                           style: TextStyle(
                             fontSize: 12,
                             color: AppTheme.info,

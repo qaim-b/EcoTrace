@@ -4,7 +4,7 @@
 class AppConstants {
   AppConstants._(); // prevent instantiation
 
-  static const String appName = 'EcoTrack';
+  static const String appName = 'EcoTrace';
   static const String appTagline = 'Small steps, big impact.';
 
   // gamification thresholds - xp needed to reach each level

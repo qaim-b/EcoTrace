@@ -85,7 +85,7 @@ class _SplashScreenState extends State<SplashScreen>
                 ),
                 const SizedBox(height: 24),
                 const Text(
-                  'EcoTrack',
+                  'EcoTrace',
                   style: TextStyle(
                     fontFamily: 'Nunito',
                     fontSize: 36,

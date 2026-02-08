@@ -28,13 +28,13 @@ class MockAuthService implements AuthService {
 
   void _seedDemoUser() {
     const demoId = 'demo-user-001';
-    _users['demo@ecotrack.com'] = _MockUserRecord(
-      email: 'demo@ecotrack.com',
+    _users['demo@ecotrace.com'] = _MockUserRecord(
+      email: 'demo@ecotrace.com',
       password: 'Demo1234',
       user: UserModel(
         id: demoId,
         name: 'Demo User',
-        email: 'demo@ecotrack.com',
+        email: 'demo@ecotrace.com',
         totalXp: 750,
         currentStreak: 5,
         longestStreak: 12,
